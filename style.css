@@ -1,0 +1,25 @@
+@media screen and (max-width: 1920px) {
+    body {
+        background-color: skyblue;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    body {
+        background-color: green;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    body {
+        background-color: red;
+
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        background-color: rgb(72, 30, 30);
+        color: white;
+    }
+}
